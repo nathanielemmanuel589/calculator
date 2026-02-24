@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+}
+
+body {
+    height: 90%;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #3f0237, #460137);
+}
+
+.calculator {
+    background: #111;
+    padding: 30px;
+    border-radius: 20px;
+    width: 360px;
+    box-shadow: 0 0 30px #00f7ff;
+    text-align: center;
+    height: 80%;
+}
+
+h1 {
+    color: #00f7ff;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 26px;
+    text-align: right;
+    background: #000;
+    color: #00f7ff;
+    box-shadow: 0 0 15px #00f7ff inset;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    padding: 18px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #111;
+    color: white;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Neon Colors */
+
+.neon-purple { box-shadow: 0 0 10px #a855f7; color: #a855f7; }
+.neon-purple:hover { background: #a855f7; color: #000; }
+
+.neon-green { box-shadow: 0 0 10px #00ff99; color: #00ff99; }
+.neon-green:hover { background: #00ff99; color: #000; }
+
+.neon-red { box-shadow: 0 0 10px #ff0066; color: #ff0066; }
+.neon-red:hover { background: #ff0066; color: #000; }
+
+.neon-orange { box-shadow: 0 0 10px #ff9900; color: #ff9900; }
+.neon-orange:hover { background: #ff9900; color: #000; }
+
+.neon-blue { box-shadow: 0 0 10px #00ccff; color: #00ccff; }
+.neon-blue:hover { background: #00ccff; color: #000; }
+
+.equal {
+    grid-column: span 1;
+}
+
+.zero {
+    grid-column: span 4;
+}
